@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VeLora - Login</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<div class="nav"><b>Ve<span>Lora</span></b><div>
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Food Order</a><a href="book.html">Table Book</a><a href="login.html" class="active">Login</a>
+</div></div>
+<div class="wrap"><div class="card"><h2>Login</h2>
+<div class="tabs"><button id="tabCust" class="active" onclick="setLoginTab('customer')">👤 Customer Login</button><button id="tabRest" onclick="setLoginTab('restaurant')">🏛️ Restaurant Login</button></div>
+<input id="loginEmail" placeholder="Email"><input id="loginPass" type="password" placeholder="Password"><button class="btn btn-o" style="width:100%" onclick="doLogin()">Login →</button>
+<p id="loginHint" style="text-align:center;margin-top:10px;color:#777;font-size:13px">Customer: Any Email + Password works<br>Restaurant Demo: admin@velora.com / admin123</p><p id="loginMsg" style="text-align:center;color:green;font-weight:700;margin-top:8px"></p></div></div>
+<script src="app.js"></script><script>updateAuthUI();</script></body></html>

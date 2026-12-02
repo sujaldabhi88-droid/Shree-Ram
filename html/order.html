@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VeLora - Food Order</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<div class="nav"><b>Ve<span>Lora</span></b><div>
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" class="active">Food Order</a><a href="book.html">Table Book</a><a href="login.html" id="loginLink">Login</a><a href="admin.html" id="adminLink" style="display:none">Admin</a><a onclick="logout()" id="logoutLink" style="display:none">Logout</a>
+</div></div>
+<div class="wrap"><h2>Food Order</h2><p class="sub" id="orderUser">Login to order faster</p><div id="foodList"></div>
+<div class="card"><h3>Delivery Details</h3><input id="oName" placeholder="Your Name"><input id="oPhone" placeholder="Phone Number"><textarea id="oAddr" placeholder="Full Address"></textarea>
+<h3 style="margin-top:10px">Payment Method</h3><div class="paybox"><label><input type="radio" name="oPay" value="UPI" checked><span>📱 UPI</span></label><label><input type="radio" name="oPay" value="Card"><span>💳 Card</span></label><label><input type="radio" name="oPay" value="Cash on Delivery"><span>💵 COD</span></label></div>
+<div id="oPayDetail"><input id="oUpi" placeholder="Enter UPI ID - e.g. name@okhdfc"></div>
+<button class="btn btn-o" style="width:100%;margin-top:10px" onclick="placeOrder()">Pay & Place Order →</button></div></div>
+<div class="modal" id="receiptModal"><div class="receipt"><h3>🍽️ VeLora Restaurant</h3><p style="text-align:center;font-size:13px;color:#777">Dahod, Gujarat • Thank You!</p><hr><p id="receiptHead"></p><table id="receiptTable"></table><hr><div id="receiptTotal"></div><p id="receiptFoot" style="text-align:center;margin-top:10px;font-size:13px;color:#555"></p><button class="btn btn-o" style="width:100%;margin-top:12px" onclick="window.print()">🖨️ Print Receipt</button><button class="btn" style="width:100%;margin-top:8px" onclick="closeReceipt()">Close</button></div></div>
+<div class="cart-bar" id="cartBar"><b id="cartText"></b><button class="btn btn-o" onclick="location.href='order.html'">View Cart →</button></div>
+<script src="app.js"></script><script>renderFood();updateAuthUI();setupOrderPay();</script></body></html>

@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VeLora - Admin</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<div class="nav"><b>Ve<span>Lora</span></b><div>
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Food Order</a><a href="book.html">Table Book</a><a href="admin.html" class="active">Admin</a><a onclick="logout()" id="logoutLink">Logout</a>
+</div></div>
+<div class="wrap"><h2>🏛️ Restaurant Dashboard</h2><p class="sub">All Food Orders + Table Bookings</p>
+<div class="row"><div class="card"><h3 id="statOrder">Orders: 0</h3></div><div class="card"><h3 id="statBook">Bookings: 0</h3></div><div class="card"><h3 id="statEarn">Earning: ₹0</h3></div></div>
+<h3>🍔 Food Orders</h3><div id="adminOrders"></div><h3>🪑 Table Bookings</h3><div id="adminBooks"></div></div>
+<script src="app.js"></script><script>renderAdmin();updateAuthUI();</script></body></html>

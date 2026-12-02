@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VeLora - Home</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<div class="nav"><b>Ve<span>Lora</span></b><div>
+<a href="index.html" class="active">Home</a><a href="menu.html">Menu</a><a href="order.html">Food Order</a><a href="book.html">Table Book</a><a href="login.html" id="loginLink">Login</a><a href="admin.html" id="adminLink" style="display:none">Admin</a><a onclick="logout()" id="logoutLink" style="display:none">Logout</a>
+</div></div>
+<div class="hero"><h1>Welcome to VeLora 🍽️</h1><p>Gujarati, Paneer, Pizza, Burger - All Time Available</p><button class="btn" onclick="location.href='menu.html'">View Menu →</button> <button class="btn btn-o" onclick="location.href='order.html'">Order Now</button></div>
+<div class="wrap"><h2>🔥 Paneer Special - All Time</h2><p class="sub">Paneer Tikka, Butter Masala, Shahi Paneer</p><div id="homePaneer"></div><h2 style="margin-top:22px">⭐ Popular</h2><div id="homePopular"></div></div>
+<script src="app.js"></script><script>renderHome();updateAuthUI();</script></body></html>

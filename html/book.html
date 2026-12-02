@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VeLora - Table Book</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<div class="nav"><b>Ve<span>Lora</span></b><div>
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Food Order</a><a href="book.html" class="active">Table Book</a><a href="login.html" id="loginLink">Login</a><a href="admin.html" id="adminLink" style="display:none">Admin</a><a onclick="logout()" id="logoutLink" style="display:none">Logout</a>
+</div></div>
+<div class="wrap"><div class="card"><h2>Book a Table</h2><p class="sub">Confirm Table + Payment + Receipt</p>
+<input id="bName" placeholder="Your Name"><input id="bPhone" placeholder="Phone Number"><div class="row"><input type="date" id="bDate"><input type="time" id="bTime"></div>
+<select id="bGuests"><option>2 Guests - ₹199 Advance</option><option>4 Guests - ₹299 Advance</option><option>6 Guests - ₹499 Advance</option><option>8+ Guests - ₹799 Advance</option></select>
+<h3>Payment Method</h3><div class="paybox"><label><input type="radio" name="bPay" value="UPI" checked><span>📱 UPI</span></label><label><input type="radio" name="bPay" value="Card"><span>💳 Card</span></label><label><input type="radio" name="bPay" value="Pay at Restaurant"><span>🏛️ Pay at Restaurant</span></label></div><input id="bUpi" placeholder="Enter UPI ID">
+<button class="btn btn-o" style="width:100%" onclick="bookTable()">Confirm & Pay →</button></div></div>
+<div class="modal" id="receiptModal"><div class="receipt"><h3>🍽️ VeLora Restaurant</h3><p style="text-align:center;font-size:13px;color:#777">Dahod, Gujarat • Thank You!</p><hr><p id="receiptHead"></p><table id="receiptTable"></table><hr><div id="receiptTotal"></div><p id="receiptFoot" style="text-align:center;margin-top:10px;font-size:13px;color:#555"></p><button class="btn btn-o" style="width:100%;margin-top:12px" onclick="window.print()">🖨️ Print Receipt</button><button class="btn" style="width:100%;margin-top:8px" onclick="closeReceipt()">Close</button></div></div>
+<script src="app.js"></script><script>updateAuthUI();setupBookPay();</script></body></html>
